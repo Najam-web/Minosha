@@ -1,0 +1,115 @@
+<?php
+   /**
+   * Template Name: Production Printing (Download Manual)
+   */
+   ?>  
+<?php get_header(); ?>
+  <!-- banner section -->
+  <section class="strip-section">
+    <div class="container">
+      <div class="bg-lable-full">
+        <p><a href="<?php echo esc_url(site_url('/'))?>">Home</a> / <a href="<?php echo esc_url(site_url('/'))?>download/">Downloads</a> / <?php single_post_title(); ?></p>
+      </div>
+    </div>
+  </section>
+  <!-- end banner section -->
+  <section class="sec-padd">
+    <div class="container"> 
+      <div class="row gy-3">
+        <div class="col-md-12">
+          <h2 class="c_heading text-uppercase mb-5">Manual for Production Printing</h2> 
+        </div> 
+      </div>  
+
+      <div class="row">
+        <div class="col-md-12">
+          <h4 class="btn-style2 mb-5">By clicking this, you will be redirected to Ricoh’s site.</h4>
+          <form class="contact-form">
+            <div class="row">
+              <div class="col-md-12">
+                <div class="mb-4">
+                  <label  class="form-label">Cutsheet Colour Production Printers</label>
+					  <?php
+					  
+					  if (have_rows('ccpp_soft')) {
+  ?>
+   
+		<select class="form-control" onchange="window.open(this.value)">
+                    <option value="0">–</option>
+      <?php 
+        while (have_rows('ccpp_soft')) {
+          the_row();
+          ?><option value="<?php the_sub_field('do_link'); ?>"><?php the_sub_field('d_title'); ?></option><?php 
+        }
+      ?>
+    </select>
+  <?php 
+}
+					  ?>
+                  
+                </div>
+
+                <div class="mb-4">
+                  <label  class="form-label">Cutsheet B & W Production Printers</label>
+                <?php
+            
+            if (have_rows('cbwpp')) {
+  ?>
+   
+    <select class="form-control" onchange="window.open(this.value)">
+                    <option value="0">–</option>
+      <?php 
+        while (have_rows('cbwpp')) {
+          the_row();
+          ?><option value="<?php the_sub_field('do_link'); ?>"><?php the_sub_field('d_title'); ?></option><?php 
+        }
+      ?>
+    </select>
+  <?php 
+}
+            ?>
+                
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label">Wide Format</label>
+                  <?php
+            
+            if (have_rows('wide_f')) {
+  ?>
+   
+    <select class="form-control" onchange="window.open(this.value)">
+                    <option value="0">–</option>
+      <?php 
+        while (have_rows('wide_f')) {
+          the_row();
+          ?><option value="<?php the_sub_field('do_link'); ?>"><?php the_sub_field('d_title'); ?></option><?php 
+        }
+      ?>
+    </select>
+  <?php 
+}
+            ?>
+                
+                </div>
+              </div>
+            </div>
+          </form>
+        </div> 
+      </div>  
+    </div>
+  </section>
+           <script type='text/javascript'>  
+ //<![CDATA[  
+ $(document).ready(function() {  
+  $('img').each(function(){  
+   var $img = $(this);  
+   var filename = $img.attr('src')  
+   $img.attr('title', filename.substring((filename.lastIndexOf('/'))+1, filename.lastIndexOf('.')));  
+   $img.attr('alt', filename.substring((filename.lastIndexOf('/'))+1, filename.lastIndexOf('.')));  
+  });  
+ });  
+ //]]>  
+ </script>   
+ 
+<?php get_footer(); ?>

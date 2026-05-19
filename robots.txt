@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap:https://minosha.in/sitemap.xml
+Sitemap:https://minosha.in/sitemap_1.xml

@@ -1,0 +1,1 @@
+jQuery(function(){jQuery("a.vp-a").YouTubePopUp();jQuery("a.vp-s").YouTubePopUp({autoplay:0});});

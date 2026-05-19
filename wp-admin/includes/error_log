@@ -1,0 +1,20 @@
+[17-Dec-2025 20:16:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php on line 16
+[27-Jan-2026 20:20:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php on line 16
+[25-Mar-2026 17:47:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php on line 16
+[14-Apr-2026 18:45:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php on line 16
+[17-Apr-2026 06:03:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-admin/includes/admin.php on line 16

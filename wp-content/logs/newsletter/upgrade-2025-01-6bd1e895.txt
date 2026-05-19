@@ -1,0 +1,38 @@
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.2 MB/2 GB - admin > Start upgrade from 0.0.0
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter_emails`] => Created table `mi_newsletter_emails`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter_sent`] => Created table `mi_newsletter_sent`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter`] => Created table `mi_newsletter`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter_user_logs`] => Created table `mi_newsletter_user_logs`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter_user_meta`] => Created table `mi_newsletter_user_meta`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter_stats`] => Created table `mi_newsletter_stats`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Array
+(
+    [`mi_newsletter_logs`] => Created table `mi_newsletter_logs`
+)
+
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > Backing up options of 0.0.0
+16-01-2025 06:35:27 - INFO  - 8.6.4 - 19.0 MB/2 GB - admin > End

@@ -1,0 +1,12 @@
+[25-Mar-2026 17:49:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/ve7fr4ojpc0z/public_html/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-content/themes/twentytwentyone/index.php on line 17
+[17-Apr-2026 04:57:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/ve7fr4ojpc0z/public_html/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-content/themes/twentytwentyone/index.php on line 17
+[30-Apr-2026 01:21:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/ve7fr4ojpc0z/public_html/wp-content/themes/twentytwentyone/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/ve7fr4ojpc0z/public_html/wp-content/themes/twentytwentyone/index.php on line 17
